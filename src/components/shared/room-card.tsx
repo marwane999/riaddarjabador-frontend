@@ -20,7 +20,7 @@ export function RoomCard({ room, locale }: RoomCardProps) {
     <div className="group bg-white border border-border shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
-          src={room.images[0] || '/images/placeholder.jpg'}
+          src={room.images[0] || 'https://riaddarjabador.com/images/riad_Jabadour.png'}
           alt={room.name}
           fill
           className="object-cover transition-transform duration-500 group-hover:scale-110"

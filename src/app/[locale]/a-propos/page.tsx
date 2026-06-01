@@ -22,9 +22,9 @@ export default function AboutPage() {
   ];
 
   const team = [
-    { name: t('owner_name'), role: t('owner_role'), desc: t('owner_desc'), image: '/images/riad_Jabadour.png' },
-    { name: t('manager_name'), role: t('manager_role'), desc: t('manager_desc'), image: '/images/riad_Jabadour.png' },
-    { name: t('chef_name'), role: t('chef_role'), desc: t('chef_desc'), image: '/images/riad_Jabadour.png' },
+    { name: t('owner_name'), role: t('owner_role'), desc: t('owner_desc'), image: 'https://riaddarjabador.com/images/riad_Jabadour.png' },
+    { name: t('manager_name'), role: t('manager_role'), desc: t('manager_desc'), image: 'https://riaddarjabador.com/images/riad_Jabadour.png' },
+    { name: t('chef_name'), role: t('chef_role'), desc: t('chef_desc'), image: 'https://riaddarjabador.com/images/riad_Jabadour.png' },
   ];
 
   return (
@@ -54,7 +54,7 @@ export default function AboutPage() {
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}
               className="relative aspect-[4/3] overflow-hidden">
-              <Image src="/images/riad_Jabadour.png" alt="Riad Dar Jabador" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+              <Image src="https://riaddarjabador.com/images/riad_Jabadour.png" alt="Riad Dar Jabador" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
             </motion.div>
           </div>
         </div>

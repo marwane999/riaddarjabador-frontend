@@ -14,7 +14,7 @@ export function HeroSection() {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      <div className="absolute inset-0 bg-[url('/images/riad_Jabadour.png')] bg-cover bg-center" />
+      <div className="absolute inset-0 bg-[url('https://riaddarjabador.com/images/riad_Jabadour.png')] bg-cover bg-center" />
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70" />
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

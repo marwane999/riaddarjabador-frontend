@@ -53,7 +53,7 @@ export default function RoomDetailPage() {
           <div className="grid lg:grid-cols-2 gap-12">
             <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}
               className="relative aspect-[4/3] overflow-hidden">
-              <Image src={room.images[0] || '/images/placeholder.jpg'} alt={room.name} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+              <Image src={room.images[0] || 'https://riaddarjabador.com/images/riad_Jabadour.png'} alt={room.name} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}>
               <p className="text-muted-foreground leading-relaxed mb-6">{room.description}</p>

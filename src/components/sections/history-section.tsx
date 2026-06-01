@@ -38,7 +38,7 @@ export function HistorySection() {
             className="relative aspect-[4/3] overflow-hidden"
           >
             <Image
-              src="/images/riad_Jabadour.png"
+              src="https://riaddarjabador.com/images/riad_Jabadour.png"
               alt="Riad Dar Jabador"
               fill
               className="object-cover"

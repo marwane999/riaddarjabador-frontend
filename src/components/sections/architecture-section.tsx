@@ -18,7 +18,7 @@ export function ArchitectureSection() {
             className="order-2 lg:order-1 relative aspect-[4/3] overflow-hidden"
           >
             <Image
-              src="/images/zellige.jpg"
+              src="https://riaddarjabador.com/images/zellige.jpg"
               alt="Architecture traditionnelle"
               fill
               className="object-cover"
