@@ -1,0 +1,225 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "rooms": "Rooms",
+    "services": "Services",
+    "pricing": "Pricing",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "book": "Book Now"
+  },
+  "home": {
+    "hero": {
+      "title": "Riad Dar Jabador",
+      "subtitle": "An authentic palace in the heart of Salé medina — for 3 centuries",
+      "rating": "4.8/5 — 50+ Google reviews",
+      "cta_primary": "Book Your Stay",
+      "cta_secondary": "Discover the Riad"
+    },
+    "trust": {
+      "expertise": "23 Years of Expertise",
+      "history": "3 Centuries of History",
+      "diploma": "Diploma Team",
+      "location": "Rabat-Salé Medina",
+      "secure": "Secure Payment",
+      "service": "24/7 Reception"
+    },
+    "history": {
+      "title": "A 300-Year Heritage",
+      "text": "The city of Salé, founded by the Zenete Ifrenid tribe in the 10th century, was proclaimed capital. Under their reign, many Andalusian families settled in Salé, such as the Beni Khayoun and Beni Achara. Riad Dar Jabador is an authentic small palace located in an exceptional region on the Atlantic coast in the heart of the historic medina of Rabat-Salé, Morocco.",
+      "cta": "Our History"
+    },
+    "rooms": {
+      "title": "Our Rooms & Suites",
+      "subtitle": "Each room tells a story...",
+      "cta": "View All Rooms",
+      "from": "From",
+      "night": "night",
+      "popular": "Most requested",
+      "book": "Book",
+      "surface": "m²",
+      "capacity": "guests"
+    },
+    "testimonials": {
+      "title": "What Our Guests Say"
+    },
+    "services": {
+      "title": "Services & Wellness",
+      "cta": "Discover Our Services"
+    },
+    "architecture": {
+      "title": "Architecture & Art of Living",
+      "text": "Inspired by traditional Arab-Andalusian habitat, Persian heritage and Roman heritage, Riad Dar Jabador is organized around a patio, at the base of an architectural structure shaped like a well. Open lounges and dining room face the patio, allowing guests to enjoy its coolness.",
+      "features": "Traditional zellige · Carved thuya wood · Hand-painted ceilings · Moroccan fountains"
+    },
+    "direct": {
+      "title": "Why Book Direct?",
+      "best_price": "Best price guaranteed",
+      "welcome": "Personalized welcome by the El Badri family",
+      "offer": "Complimentary welcome drink",
+      "cancel": "Free cancellation up to 7 days before",
+      "secure": "100% secure payment (Stripe)",
+      "cta": "Book Direct and Save 15%"
+    },
+    "gallery": {
+      "title": "Photo Gallery",
+      "cta": "View Full Gallery"
+    },
+    "contact": {
+      "title": "Ready to Experience Dar Jabador?",
+      "book": "Book Now",
+      "contact_us": "Contact Us"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Our Story, Our Family",
+      "subtitle": "Three centuries of Moroccan authenticity"
+    },
+    "history": "History of Salé",
+    "riad": "The Riad",
+    "team": "Our Team",
+    "vision": "Our Vision",
+    "vision_text": "Excellence guaranteed! The Riad Dar Jabador team offers you varied, high-level services and will do their best to make your stay so enjoyable that you will want to come back.",
+    "owner_name": "Mr. El Badri H Mohamed",
+    "owner_role": "Owner",
+    "owner_desc": "23 years of experience in tourism. Theater actor (1972-1980), antiques dealer (1980-1990). Speaks Arabic, French, Italian and some English.",
+    "manager_name": "Miss El Badri Kaoutar",
+    "manager_role": "Manager",
+    "manager_desc": "Graduate of the Salé Hotel School and the Paris School of Hairdressing and Aesthetics. Internships at Hotel Le Diwan Rabat, Amphitrite Palace and Riad Dar el Mouhit.",
+    "chef_name": "Mrs. Slaoui",
+    "chef_role": "Head Chef",
+    "chef_desc": "Specialist in Moroccan Cuisine.",
+    "cta": "Book your stay with the El Badri family"
+  },
+  "rooms": {
+    "hero": {
+      "title": "Our Rooms & Suites"
+    },
+    "intro": "The traditional habitat of Morocco, especially the ancient riads, is a cultural treasure. Their origin goes back far in time, but in their current form, they are a temporal Muslim representation of paradise. Riad Dar Jabador is an ancient riad, its construction dating back 3 centuries.",
+    "features": "Features",
+    "amenities": "Amenities",
+    "from": "From",
+    "night": "per night",
+    "book": "Book this room",
+    "popular": "Most requested",
+    "capacity": "Capacity",
+    "surface": "Surface",
+    "beds": "Beds",
+    "not_found": "Room not found"
+  },
+  "services": {
+    "hero": {
+      "title": "Services & Wellness"
+    },
+    "intro": "The Riad Dar Jabador team offers you varied, high-level services. Excellence guaranteed!",
+    "tours": "Tourist visits on request",
+    "special": "Special services on request",
+    "reception": "24/7 Reception",
+    "checkin": "Check-in from 2pm to Midnight",
+    "checkout": "Check-out from 7:30am to 11am",
+    "languages": "Languages: Arabic, French, Italian, English",
+    "cooking": "Moroccan Cooking Classes",
+    "wellness": "Hairdressing & Aesthetics",
+    "car": "Car Rental",
+    "garage": "Garage — 1€/day",
+    "cta": "Book with included services"
+  },
+  "pricing": {
+    "hero": {
+      "title": "Our Prices — Direct Booking"
+    },
+    "table_header_room": "Room / Suite",
+    "table_header_low": "Low Season",
+    "table_header_high": "High Season",
+    "table_header_capacity": "Capacity",
+    "breakfast": "Breakfast included",
+    "payment": "Payment accepted: cash, credit card (Stripe)",
+    "cancel": "Free cancellation up to 7 days before arrival",
+    "guarantee": "Best price guaranteed for direct booking",
+    "offer": "Book directly and get a welcome drink and personalized advice",
+    "cta": "Book Now"
+  },
+  "gallery": {
+    "hero": {
+      "title": "Photo Gallery"
+    },
+    "filter_all": "All",
+    "filter_rooms": "Rooms",
+    "filter_patio": "Patio",
+    "filter_terrace": "Terrace",
+    "filter_restaurant": "Restaurant",
+    "filter_details": "Details",
+    "no_images": "No images found"
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact Us"
+    },
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "form_title": "Send us a message",
+    "form_name": "Name",
+    "form_email": "Email",
+    "form_phone": "Phone",
+    "form_subject": "Subject",
+    "form_message": "Message",
+    "form_submit": "Send",
+    "form_success": "Message sent successfully! We will get back to you as soon as possible.",
+    "form_error": "An error occurred. Please try again.",
+    "or_book": "Or book directly online",
+    "hours": "24/7 Reception"
+  },
+  "reservation": {
+    "title": "Reservation",
+    "step_dates": "Dates",
+    "step_room": "Room",
+    "step_info": "Information",
+    "step_payment": "Payment",
+    "step_confirm": "Confirmation",
+    "select_dates": "Select your dates",
+    "check_in": "Check-in",
+    "check_out": "Check-out",
+    "select_room": "Choose your room",
+    "guest_info": "Your information",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "country": "Country",
+    "requests": "Special requests",
+    "summary": "Summary",
+    "total": "Total",
+    "pay": "Pay",
+    "confirm_title": "Booking Confirmed!",
+    "confirm_text": "Your booking has been confirmed. A confirmation email has been sent to you.",
+    "booking_ref": "Reference",
+    "error": "An error occurred. Please try again.",
+    "nights": "nights"
+  },
+  "footer": {
+    "tagline": "Moroccan authenticity at the heart of history — for 3 centuries",
+    "quick_links": "Quick Links",
+    "our_rooms": "Our Rooms",
+    "our_services": "Our Services",
+    "contact": "Contact",
+    "follow": "Follow Us",
+    "copyright": "Riad Dar Jabador. All rights reserved.",
+    "newsletter": "Newsletter",
+    "newsletter_placeholder": "Your email",
+    "newsletter_button": "Subscribe"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "close": "Close",
+    "menu": "Menu",
+    "language": "Language",
+    "book_now": "Book Now",
+    "whatsapp": "Book via WhatsApp",
+    "learn_more": "Learn More",
+    "back": "Back",
+    "mad": "MAD"
+  }
+}

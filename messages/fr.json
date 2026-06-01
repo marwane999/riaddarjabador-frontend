@@ -1,0 +1,225 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "rooms": "Chambres",
+    "services": "Services",
+    "pricing": "Tarifs",
+    "gallery": "Galerie",
+    "contact": "Contact",
+    "book": "Réserver"
+  },
+  "home": {
+    "hero": {
+      "title": "Riad Dar Jabador",
+      "subtitle": "Un palais authentique au cœur de Salé médina — depuis 3 siècles",
+      "rating": "4.8/5 — 50+ avis Google",
+      "cta_primary": "Réservez Votre Séjour",
+      "cta_secondary": "Découvrir le Riad"
+    },
+    "trust": {
+      "expertise": "23 Ans d'Expertise",
+      "history": "3 Siècles d'Histoire",
+      "diploma": "Équipe Diplomée",
+      "location": "Médina Rabat-Salé",
+      "secure": "Paiement Sécurisé",
+      "service": "Accueil 24h/24"
+    },
+    "history": {
+      "title": "Un Héritage de 300 Ans",
+      "text": "La ville de Salé, fondée par la tribu zénète des Ifrenides au Xe siècle, fut proclamée capitale. Sous leur règne s'installèrent à Salé de nombreuses familles andalouses, comme les Beni Khayoun et les Beni Achara. Riad Dar Jabador est un petit palais authentique situé dans une région exceptionnelle au bord de l'océan Atlantique au coeur de la médina historique de Rabat-Salé au Maroc.",
+      "cta": "Notre Histoire"
+    },
+    "rooms": {
+      "title": "Nos Chambres & Suites",
+      "subtitle": "Chaque chambre raconte une histoire...",
+      "cta": "Voir Toutes les Chambres",
+      "from": "À partir de",
+      "night": "nuit",
+      "popular": "La plus demandée",
+      "book": "Réserver",
+      "surface": "m²",
+      "capacity": "personnes"
+    },
+    "testimonials": {
+      "title": "Ce Que Disent Nos Hôtes"
+    },
+    "services": {
+      "title": "Services & Bien-être",
+      "cta": "Découvrir Nos Services"
+    },
+    "architecture": {
+      "title": "Architecture & Art de Vivre",
+      "text": "Inspiré de l'habitat arabo-andalou traditionnel, de l'héritage persan et de l'héritage romain, Riad Dar Jabador s'organise autour d'un patio, à la base d'une structure architecturale en forme de puits. Des salons et la salle à manger ouverts sont tournés vers le patio et permettent de profiter de sa fraîcheur.",
+      "features": "Zellige traditionnel · Bois de thuya sculpté · Plafonds peints à la main · Fontaines marocaines"
+    },
+    "direct": {
+      "title": "Pourquoi Réserver Directement ?",
+      "best_price": "Meilleur prix garanti",
+      "welcome": "Accueil personnalisé par la famille El Badri",
+      "offer": "Verre de bienvenue offert",
+      "cancel": "Annulation gratuite jusqu'à 7 jours avant",
+      "secure": "Paiement 100% sécurisé (Stripe)",
+      "cta": "Réservez en Direct et Économisez 15%"
+    },
+    "gallery": {
+      "title": "Galerie Photos",
+      "cta": "Voir Toute la Galerie"
+    },
+    "contact": {
+      "title": "Prêt à Vivre l'Expérience Dar Jabador ?",
+      "book": "Réservez Maintenant",
+      "contact_us": "Contactez-nous"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Notre Histoire, Notre Famille",
+      "subtitle": "Trois siècles d'authenticité marocaine"
+    },
+    "history": "Histoire de Salé",
+    "riad": "Le Riad",
+    "team": "Notre Équipe",
+    "vision": "Notre Vision",
+    "vision_text": "Excellence garantie ! L'équipe de Riad Dar Jabador vous offre des services variés, à haut niveau et fera le meilleur pour que votre séjour sera tellement agréable que vous aurez envie d'y revenir.",
+    "owner_name": "M. El Badri H Mohamed",
+    "owner_role": "Propriétaire",
+    "owner_desc": "23 ans d'expérience dans le tourisme. Acteur de théâtre (1972-1980), antiquaire (1980-1990). Parle arabe, français, italien et anglais.",
+    "manager_name": "Mlle El Badri Kaoutar",
+    "manager_role": "Gérante",
+    "manager_desc": "Diplômée de l'École Hôtelière de Salé et de l'École Parisienne de Coiffure et Esthétique. Stages à l'Hôtel Le Diwan Rabat, l'Amphitrite Palace et Riad Dar el Mouhit.",
+    "chef_name": "Mme Slaoui",
+    "chef_role": "Chef Cuisinière",
+    "chef_desc": "Spécialiste en Cuisine Marocaine.",
+    "cta": "Réservez votre séjour avec la famille El Badri"
+  },
+  "rooms": {
+    "hero": {
+      "title": "Nos Chambres & Suites"
+    },
+    "intro": "L'habitat traditionnel du Maroc, en particulier les riads anciens, est un trésor culturel. Leur origine remonte loin dans le temps, mais sous leur forme actuelle, ils sont une représentation temporelle musulmane du paradis. Riad Dar Jabador est un riad antique, sa construction est datée de 3 siècles.",
+    "features": "Caractéristiques",
+    "amenities": "Équipements",
+    "from": "À partir de",
+    "night": "par nuit",
+    "book": "Réserver cette chambre",
+    "popular": "La plus demandée",
+    "capacity": "Capacité",
+    "surface": "Surface",
+    "beds": "Literie",
+    "not_found": "Chambre non trouvée"
+  },
+  "services": {
+    "hero": {
+      "title": "Services & Bien-être"
+    },
+    "intro": "L'équipe de Riad Dar Jabador vous offre des services variés, à haut niveau. Excellence garantie !",
+    "tours": "Visites touristiques sur demande",
+    "special": "Services sur demande",
+    "reception": "Réception 24h/24",
+    "checkin": "Arrivée de 14h à Minuit",
+    "checkout": "Départ de 7h30 à 11h",
+    "languages": "Langues : Arabe, Français, Italien, Anglais",
+    "cooking": "Cours de Cuisine Marocaine",
+    "wellness": "Coiffure & Esthétique",
+    "car": "Location de voitures",
+    "garage": "Garage — 1€/jour",
+    "cta": "Réservez avec services inclus"
+  },
+  "pricing": {
+    "hero": {
+      "title": "Nos Tarifs — Réservation Directe"
+    },
+    "table_header_room": "Chambre / Suite",
+    "table_header_low": "Basse Saison",
+    "table_header_high": "Haute Saison",
+    "table_header_capacity": "Capacité",
+    "breakfast": "Petit-déjeuner inclus",
+    "payment": "Paiement accepté : espèces, carte bancaire (Stripe)",
+    "cancel": "Annulation gratuite jusqu'à 7 jours avant",
+    "guarantee": "Meilleur prix garanti en réservation directe",
+    "offer": "Réservez directement et obtenez un verre de bienvenue et des conseils personnalisés",
+    "cta": "Réserver Maintenant"
+  },
+  "gallery": {
+    "hero": {
+      "title": "Galerie Photos"
+    },
+    "filter_all": "Tout",
+    "filter_rooms": "Chambres",
+    "filter_patio": "Patio",
+    "filter_terrace": "Terrasse",
+    "filter_restaurant": "Restaurant",
+    "filter_details": "Détails",
+    "no_images": "Aucune image trouvée"
+  },
+  "contact": {
+    "hero": {
+      "title": "Contactez-Nous"
+    },
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "form_title": "Envoyez-nous un message",
+    "form_name": "Nom",
+    "form_email": "Email",
+    "form_phone": "Téléphone",
+    "form_subject": "Sujet",
+    "form_message": "Message",
+    "form_submit": "Envoyer",
+    "form_success": "Message envoyé avec succès ! Nous vous répondrons dans les plus brefs délais.",
+    "form_error": "Une erreur est survenue. Veuillez réessayer.",
+    "or_book": "Ou réservez directement en ligne",
+    "hours": "Réception 24h/24"
+  },
+  "reservation": {
+    "title": "Réservation",
+    "step_dates": "Dates",
+    "step_room": "Chambre",
+    "step_info": "Informations",
+    "step_payment": "Paiement",
+    "step_confirm": "Confirmation",
+    "select_dates": "Sélectionnez vos dates",
+    "check_in": "Arrivée",
+    "check_out": "Départ",
+    "select_room": "Choisissez votre chambre",
+    "guest_info": "Vos informations",
+    "name": "Nom complet",
+    "email": "Email",
+    "phone": "Téléphone",
+    "country": "Pays",
+    "requests": "Demandes spéciales",
+    "summary": "Récapitulatif",
+    "total": "Total",
+    "pay": "Payer",
+    "confirm_title": "Réservation Confirmée !",
+    "confirm_text": "Votre réservation a été confirmée. Un email de confirmation vous a été envoyé.",
+    "booking_ref": "Référence",
+    "error": "Une erreur est survenue. Veuillez réessayer.",
+    "nights": "nuits"
+  },
+  "footer": {
+    "tagline": "L'authenticité marocaine au cœur de l'histoire — depuis 3 siècles",
+    "quick_links": "Liens Rapides",
+    "our_rooms": "Nos Chambres",
+    "our_services": "Nos Services",
+    "contact": "Contact",
+    "follow": "Suivez-nous",
+    "copyright": "Riad Dar Jabador. Tous droits réservés.",
+    "newsletter": "Newsletter",
+    "newsletter_placeholder": "Votre email",
+    "newsletter_button": "S'abonner"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "close": "Fermer",
+    "menu": "Menu",
+    "language": "Langue",
+    "book_now": "Réservez Maintenant",
+    "whatsapp": "Réservez sur WhatsApp",
+    "learn_more": "En Savoir Plus",
+    "back": "Retour",
+    "mad": "MAD"
+  }
+}
